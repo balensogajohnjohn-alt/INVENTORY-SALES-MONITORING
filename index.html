@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An educational guide to using Google Sheets for inventory and sales monitoring in small businesses.">
+  <title>SheetSmart | Home</title>
+  <link rel="stylesheet" href="test.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">▦</span> SheetSmart</a>
+      <nav aria-label="Main navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="content.html">Main Content</a>
+        <a href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">A SIMPLE DIGITAL BUSINESS GUIDE</p>
+          <h1>Manage your stock.<br><span>Monitor your sales.</span></h1>
+          <p class="hero-copy">Discover how Google Sheets can help a business organize product records, track inventory, and understand sales in one convenient spreadsheet.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="content.html">Explore the guide <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="resources.html">View step-by-step tutorial</a>
+          </div>
+        </div>
+
+        <div class="dashboard-preview" aria-label="Illustration of an inventory and sales spreadsheet dashboard">
+          <div class="preview-top">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="preview-title">Store Overview</span>
+          </div>
+
+          <div class="metric-grid">
+            <div class="metric">
+              <small>Products</small>
+              <strong>128</strong>
+              <span>Items listed</span>
+            </div>
+            <div class="metric">
+              <small>Stock status</small>
+              <strong>Healthy</strong>
+              <span>Sample status</span>
+            </div>
+            <div class="metric">
+              <small>Sales today</small>
+              <strong>₱4,850</strong>
+              <span>Example amount</span>
+            </div>
+          </div>
+
+          <div class="mini-table">
+            <div class="mini-row mini-head">
+              <span>Product</span>
+              <span>Stock</span>
+              <span>Status</span>
+            </div>
+            <div class="mini-row">
+              <span>Notebook</span>
+              <b>45</b>
+              <em class="status good">Available</em>
+            </div>
+            <div class="mini-row">
+              <span>Ballpen</span>
+              <b>8</b>
+              <em class="status low">Low stock</em>
+            </div>
+            <div class="mini-row">
+              <span>Folder</span>
+              <b>32</b>
+              <em class="status good">Available</em>
+            </div>
+          </div>
+          <p class="sample-note">Illustrative sample data — not live store records.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">PROJECT OVERVIEW</p>
+          <h2>What is the project about?</h2>
+          <p>This project explains how Google Sheets can be used as a practical tool for inventory and sales monitoring, especially for small businesses that need organized and accessible records.</p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <div class="card-icon">▤</div>
+            <h3>Inventory records</h3>
+            <p>List products, prices, starting quantities, stock received, and items sold.</p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon">₱</div>
+            <h3>Sales monitoring</h3>
+            <p>Record transactions and calculate sales totals using spreadsheet formulas.</p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon">▥</div>
+            <h3>Clear reports</h3>
+            <p>Use sorting, filters, and charts to make business information easier to understand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section">
+      <div class="container two-column">
+        <div>
+          <p class="eyebrow">PROJECT OBJECTIVES</p>
+          <h2>What will you learn?</h2>
+          <ul class="check-list">
+            <li>Understand the role of Google Sheets in business recordkeeping.</li>
+            <li>Organize product information in an inventory table.</li>
+            <li>Record sales and calculate totals with formulas.</li>
+            <li>Recognize how accurate records support better decisions.</li>
+          </ul>
+        </div>
+
+        <div class="note-panel">
+          <span class="panel-label">WHY IT MATTERS</span>
+          <h3>Better records support better decisions.</h3>
+          <p>When stock and sales information is updated regularly, a business can more easily identify products that need restocking, review sales activity, and reduce recording errors.</p>
+          <a class="text-link" href="content.html">See the sample workflow →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>SheetSmart</strong> · Google Sheets for Inventory and Sales Monitoring</p>
+      <p>IT 111 Final Project · Prepared by: <span class="placeholder">[Insert group members' names]</span></p>
+    </div>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn how to organize inventory and monitor sales using Google Sheets, sample tables, and formulas.">
+  <title>SheetSmart | Main Content</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">▦</span> SheetSmart</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="content.html">Main Content</a>
+        <a href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">PAGE 2 · MAIN CONTENT</p>
+        <h1>From product records<br><span>to sales reports.</span></h1>
+        <p>Explore the basic workflow of using Google Sheets to keep inventory and sales information organized.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading left-heading">
+          <p class="eyebrow">01 · INVENTORY MONITORING</p>
+          <h2>Keep track of available products</h2>
+          <p>An inventory sheet stores important details about the products a business has. The sample below shows how a small school-supplies store might arrange its records.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Sample inventory record (all values are for demonstration only)</caption>
+            <thead>
+              <tr>
+                <th>Product ID</th>
+                <th>Product name</th>
+                <th>Starting stock</th>
+                <th>Stock in</th>
+                <th>Sold</th>
+                <th>Remaining stock</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>P001</td><td>Notebook</td><td>30</td><td>20</td><td>5</td><td class="number-cell">45</td></tr>
+              <tr><td>P002</td><td>Ballpen</td><td>25</td><td>10</td><td>27</td><td class="number-cell">8</td></tr>
+              <tr><td>P003</td><td>Folder</td><td>20</td><td>15</td><td>3</td><td class="number-cell">32</td></tr>
+              <tr><td>P004</td><td>Pad paper</td><td>40</td><td>0</td><td>12</td><td class="number-cell">28</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="formula-callout">
+          <div>
+            <span class="panel-label">EXAMPLE FORMULA</span>
+            <h3>Calculate remaining stock automatically</h3>
+            <p>In the Remaining Stock cell, enter a formula that adds starting stock and stock received, then subtracts the quantity sold.</p>
+          </div>
+          <code>=C2+D2-E2</code>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section">
+      <div class="container">
+        <div class="section-heading left-heading">
+          <p class="eyebrow">02 · SALES MONITORING</p>
+          <h2>Record each sale clearly</h2>
+          <p>A sales sheet records each transaction. It can include the date, product, quantity sold, unit price, and total amount.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Sample daily sales record (all values are for demonstration only)</caption>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Product</th>
+                <th>Quantity</th>
+                <th>Unit price</th>
+                <th>Total sales</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Dec. 1</td><td>Notebook</td><td>5</td><td>₱35.00</td><td class="number-cell">₱175.00</td></tr>
+              <tr><td>Dec. 1</td><td>Ballpen</td><td>10</td><td>₱12.00</td><td class="number-cell">₱120.00</td></tr>
+              <tr><td>Dec. 2</td><td>Folder</td><td>3</td><td>₱18.00</td><td class="number-cell">₱54.00</td></tr>
+              <tr><td>Dec. 2</td><td>Pad paper</td><td>4</td><td>₱28.00</td><td class="number-cell">₱112.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="formula-callout">
+          <div>
+            <span class="panel-label">EXAMPLE FORMULA</span>
+            <h3>Calculate the total for each transaction</h3>
+            <p>Multiply the quantity sold by the unit price. If quantity is in column C and unit price is in column D:</p>
+          </div>
+          <code>=C2*D2</code>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading left-heading">
+          <p class="eyebrow">03 · SAMPLE BUSINESS WORKFLOW</p>
+          <h2>How the process works</h2>
+          <p>Here is one simple example of how a school-supplies store can use Google Sheets during a normal business day.</p>
+        </div>
+
+        <div class="workflow">
+          <article class="workflow-step">
+            <span>1</span>
+            <div>
+              <h3>Enter product information</h3>
+              <p>List each product, its ID, unit price, and starting stock in the inventory sheet.</p>
+            </div>
+          </article>
+
+          <article class="workflow-step">
+            <span>2</span>
+            <div>
+              <h3>Update stock received</h3>
+              <p>When new products arrive, record the additional quantity in the Stock In column.</p>
+            </div>
+          </article>
+
+          <article class="workflow-step">
+            <span>3</span>
+            <div>
+              <h3>Record every sale</h3>
+              <p>Enter the transaction date, product, quantity, and unit price in the sales sheet.</p>
+            </div>
+          </article>
+
+          <article class="workflow-step">
+            <span>4</span>
+            <div>
+              <h3>Review totals and stock</h3>
+              <p>Use formulas to calculate sales and remaining stock, then check for products that need restocking.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="tip-banner">
+          <strong>Remember:</strong> The sample tables on this website are illustrations. For an actual business, the Google Sheets file must be updated with real and verified transactions.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>SheetSmart</strong> · Google Sheets for Inventory and Sales Monitoring</p>
+      <p>IT 111 Final Project · Prepared by: <span class="placeholder">[Insert group members' names]</span></p>
+    </div>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly tutorial and best practices for inventory and sales monitoring in Google Sheets.">
+  <title>SheetSmart | Resources</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">▦</span> SheetSmart</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="content.html">Main Content</a>
+        <a class="active" href="resources.html">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">PAGE 3 · ADDITIONAL INFORMATION</p>
+        <h1>Start using Sheets<br><span>with confidence.</span></h1>
+        <p>Follow this beginner-friendly guide and use these practices to keep your records clear and reliable.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading left-heading">
+          <p class="eyebrow">QUICK TUTORIAL</p>
+          <h2>Create a simple inventory sheet</h2>
+          <p>These steps describe a basic workflow. You can adapt the columns to the needs of your chosen business.</p>
+        </div>
+
+        <div class="tutorial-list">
+          <article class="tutorial-item">
+            <span class="tutorial-number">01</span>
+            <div>
+              <h3>Open Google Sheets</h3>
+              <p>Visit <a href="https://sheets.google.com/" target="_blank" rel="noopener noreferrer">Google Sheets</a> and sign in to your Google Account. Create a blank spreadsheet.</p>
+            </div>
+          </article>
+
+          <article class="tutorial-item">
+            <span class="tutorial-number">02</span>
+            <div>
+              <h3>Name your spreadsheet</h3>
+              <p>Give it a clear title, such as “Store Inventory and Sales Record,” so it is easy to identify.</p>
+            </div>
+          </article>
+
+          <article class="tutorial-item">
+            <span class="tutorial-number">03</span>
+            <div>
+              <h3>Add column headings</h3>
+              <p>For inventory, use headings such as Product ID, Product Name, Starting Stock, Stock In, Sold, and Remaining Stock.</p>
+            </div>
+          </article>
+
+          <article class="tutorial-item">
+            <span class="tutorial-number">04</span>
+            <div>
+              <h3>Enter records and formulas</h3>
+              <p>Enter sample or actual product details. Use <code>=C2+D2-E2</code> to calculate remaining stock when your columns match the example on the Main Content page.</p>
+            </div>
+          </article>
+
+          <article class="tutorial-item">
+            <span class="tutorial-number">05</span>
+            <div>
+              <h3>Format and review your data</h3>
+              <p>Format prices as currency, make headings easy to see, and check formulas and entries for mistakes.</p>
+            </div>
+          </article>
+
+          <article class="tutorial-item">
+            <span class="tutorial-number">06</span>
+            <div>
+              <h3>Create a sales sheet</h3>
+              <p>Add Date, Product, Quantity, Unit Price, and Total Sales. Use <code>=C2*D2</code> to calculate each transaction total when the columns match the example.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section">
+      <div class="container two-column">
+        <div>
+          <p class="eyebrow">BEST PRACTICES</p>
+          <h2>Keep your spreadsheet dependable</h2>
+          <ul class="check-list">
+            <li>Use clear and consistent column headings.</li>
+            <li>Enter transactions as soon as possible.</li>
+            <li>Check physical stock against spreadsheet records regularly.</li>
+            <li>Use filters to find products or dates more easily.</li>
+            <li>Protect important formula cells from accidental editing.</li>
+            <li>Limit sharing access to people who need it.</li>
+            <li>Keep a backup or version history for important records.</li>
+          </ul>
+        </div>
+
+        <aside class="note-panel">
+          <span class="panel-label">IMPORTANT REMINDER</span>
+          <h3>Protect business information.</h3>
+          <p>Do not make private business records public. Share a spreadsheet only with authorized people and choose access permissions carefully.</p>
+          <a class="text-link" href="https://support.google.com/drive/answer/2494822" target="_blank" rel="noopener noreferrer">Learn about sharing files →</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading left-heading">
+          <p class="eyebrow">REFERENCES</p>
+          <h2>Learn more from Google</h2>
+          <p>The following official resources can help users understand and use Google Sheets.</p>
+        </div>
+
+        <div class="resource-grid">
+          <a class="resource-card" href="https://support.google.com/docs/answer/6000292" target="_blank" rel="noopener noreferrer">
+            <span>GOOGLE WORKSPACE LEARNING</span>
+            <h3>Google Sheets Help</h3>
+            <p>Find guidance for creating, editing, and formatting spreadsheets.</p>
+            <b>Open resource ↗</b>
+          </a>
+
+          <a class="resource-card" href="https://support.google.com/docs/answer/181110" target="_blank" rel="noopener noreferrer">
+            <span>GOOGLE DOCS EDITORS HELP</span>
+            <h3>Use formulas and functions</h3>
+            <p>Learn how formulas and functions can perform calculations in Sheets.</p>
+            <b>Open resource ↗</b>
+          </a>
+
+          <a class="resource-card" href="https://support.google.com/drive/answer/2494822" target="_blank" rel="noopener noreferrer">
+            <span>GOOGLE DRIVE HELP</span>
+            <h3>Share files from Google Drive</h3>
+            <p>Understand file-sharing options and access permissions.</p>
+            <b>Open resource ↗</b>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>SheetSmart</strong> · Google Sheets for Inventory and Sales Monitoring</p>
+      <p>IS 111 Final Project · Prepared by: <span class="placeholder">[;/BALENSOGA,SENO,VILLOJAN]</span></p>
+    </div>
+  </footer>
+</body>
+</html>
